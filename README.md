@@ -20,7 +20,7 @@ TrainTrack is a small Java desktop application built primarily for educational p
 The project served as practical experience in connecting a Java application to an external API and presenting structured data through a desktop interface.
 
 ## Architecture
-<img width="982" height="2166" alt="image" src="https://github.com/user-attachments/assets/c0759db1-3e4c-48b8-b823-127e4b8a9fd5" />
+<img width="491" height="1083" alt="image" src="https://github.com/user-attachments/assets/c0759db1-3e4c-48b8-b823-127e4b8a9fd5" />
 
 ## Screenshots
 <img width="865" height="707" alt="image" src="https://github.com/user-attachments/assets/95b5102a-8c46-4585-939a-636bc71432aa" />
